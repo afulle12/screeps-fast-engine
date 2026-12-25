@@ -1,0 +1,12 @@
+{
+  "name": "screeps-fast-engine",
+  "version": "0.1.0",
+  "description": "In-process Screeps room simulator for quick offline runs of bot code",
+  "main": "tools/fastEngine.js",
+  "license": "MIT",
+  "scripts": {
+    "example": "node examples/run.js",
+    "test": "node test/run.js"
+  },
+  "dependencies": { "lodash": "^3.10.1" }
+}

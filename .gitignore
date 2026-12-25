@@ -1,0 +1,59 @@
+# This repository is meant to be public. Secrets are excluded by pattern.
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+APIkey.txt
+*apikey*
+*api_key*
+*.token
+token.txt
+auth-token*
+secrets.json
+credentials.json
+*.pem
+*.key
+!*.public.key
+
+# Live-probe rig (test/api/): the auth token and the rate-limit ledger are
+# per-account state, never repository content.
+**/test/api/probe.config.json
+**/test/api/.probe-state.json
+
+# Screeps local state that should not be mirrored
+.screeps-token
+screeps.com/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.claude/
+src/
+scratch/
+**/test/reports/
+**/test/test/
+
+# Captures and fixtures — large, and Memory dumps can contain account detail
+*Block.txt
+memory_*.json
+market_*.json
+fixture-*.json
+rooms_*.json
+
+# Tooling noise
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.DS_Store
+.cache/
+.vite/
+tmp/
+*.tsbuildinfo
+**/tools/.compact-staging/
+**/tools/.compact-rollback/
+**/tools/.staging/
+**/tools/.rollback/
+**/tools/.last-build.json
